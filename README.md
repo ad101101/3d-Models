@@ -1,2 +1,37 @@
-# 3d-Models
-this is a repo with all of my 3d models
+# 3D Models
+
+A collection of my 3D models and animations.
+
+## Kid Kidnapper (animated short)
+
+[![Kid Kidnapper preview: click to watch the full video](previews/kid-kidnapper.gif)](videos/kid-kidnapper.mp4)
+
+**▶ [Watch the full video (1:21, 1080p)](videos/kid-kidnapper.mp4)**
+
+A short 3D animated film. A father and his son are out on a sunny, flower-filled field when a robot kidnaps the boy and takes him away to a glowing, digital world. The father follows them there and rescues his son.
+
+| | |
+|---|---|
+| **Length** | 1 min 21 s |
+| **Resolution** | 1920 × 1080 |
+| **Characters** | The father, the son, the robot kidnapper |
+| **Scenes** | A grassy field with flowers, a digital "data" world |
+| **Made for** | [My class final project] |
+| **Made with** | [Software, e.g. Blender / Maya] |
+
+## Repository layout
+
+```
+3d-Models/
+├── videos/      # rendered animations
+├── previews/    # GIF and image previews used in this README
+└── README.md
+```
+
+## License
+
+[Choose one, e.g. CC BY 4.0 (others can share it with credit) or "All rights reserved".]
+
+## Author
+
+Made by [Aditya Srivastava] ([@ad101101](https://github.com/ad101101)).
