@@ -21,21 +21,25 @@ A short 3D animated film. A father and his son are out on a sunny, flower-filled
 
 ## Doctor Strange (character model)
 
-My 3D character model of Doctor Strange.
+<img src="previews/doctor-strange-turntable.gif" alt="Doctor Strange model turning around" width="360">
+
+My 3D character model of Doctor Strange, rigged with a skeleton, with his red cape, blue robes, necklace with a green gem, and bandaged hands.
+
+**🔄 [View it in 3D on GitHub](models/doctor-strange.stl)** (drag to rotate, scroll to zoom)
 
 | | |
 |---|---|
-| **File** | [`models/doctor-strange.mb`](models/doctor-strange.mb) |
-| **Format** | Maya Binary (`.mb`) |
+| **Maya file** | [`models/doctor-strange.mb`](models/doctor-strange.mb) |
+| **3D preview file** | [`models/doctor-strange.stl`](models/doctor-strange.stl) (shape only, no colours) |
 | **Made with** | Autodesk Maya 2026 |
 
-To open it, download the file and open it in Maya 2026 or newer.
+To edit it, download the `.mb` file and open it in Maya 2026 or newer.
 
 ## Repository layout
 
 ```
 3d-Models/
-├── models/      # model files (Maya .mb)
+├── models/      # model files (Maya .mb) and STL previews
 ├── videos/      # rendered animations
 ├── previews/    # GIF and image previews used in this README
 └── README.md
