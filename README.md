@@ -1,6 +1,6 @@
 # 3D Models
 
-A collection of my 3D models and animations.
+A collection of my 3D models and animations, made in Autodesk Maya.
 
 ## Kid Kidnapper (animated short)
 
@@ -17,12 +17,25 @@ A short 3D animated film. A father and his son are out on a sunny, flower-filled
 | **Characters** | The father, the son, the robot kidnapper |
 | **Scenes** | A grassy field with flowers, a digital "data" world |
 | **Made for** | [My class final project] |
-| **Made with** | [Software, e.g. Blender / Maya] |
+| **Made with** | [Autodesk Maya] |
+
+## Doctor Strange (character model)
+
+My 3D character model of Doctor Strange.
+
+| | |
+|---|---|
+| **File** | [`models/doctor-strange.mb`](models/doctor-strange.mb) |
+| **Format** | Maya Binary (`.mb`) |
+| **Made with** | Autodesk Maya 2026 |
+
+To open it, download the file and open it in Maya 2026 or newer.
 
 ## Repository layout
 
 ```
 3d-Models/
+├── models/      # model files (Maya .mb)
 ├── videos/      # rendered animations
 ├── previews/    # GIF and image previews used in this README
 └── README.md
