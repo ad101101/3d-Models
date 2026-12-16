@@ -35,11 +35,23 @@ My 3D character model of Doctor Strange, rigged with a skeleton, with his red ca
 
 To edit it, download the `.mb` file and open it in Maya 2026 or newer.
 
+## Studio (room render)
+
+![Studio render: a basketball-themed room with a brick wall, a TV showing a basketball game, a framed number 30 Curry jersey, a wall-mounted hoop and a basketball on the floor](renders/studio.png)
+
+A rendered 3D room with a basketball theme. It has red brick walls, a TV playing a basketball video game above a blue cabinet, a framed number 30 Curry jersey lit from behind, a small hoop on the wall, a desk and a basketball on the floor.
+
+| | |
+|---|---|
+| **File** | [`renders/studio.png`](renders/studio.png) (1920 × 1080 render) |
+| **Made with** | [Autodesk Maya] |
+
 ## Repository layout
 
 ```
 3d-Models/
 ├── models/      # model files (Maya .mb) and STL previews
+├── renders/     # still renders
 ├── videos/      # rendered animations
 ├── previews/    # GIF and image previews used in this README
 └── README.md
