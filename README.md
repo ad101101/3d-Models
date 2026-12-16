@@ -59,7 +59,9 @@ A rendered 3D room with a basketball theme. It has red brick walls, a TV playing
 
 ## License
 
-[Choose one, e.g. CC BY 4.0 (others can share it with credit) or "All rights reserved".]
+[![License: CC BY-NC 4.0](https://img.shields.io/badge/License-CC%20BY--NC%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by-nc/4.0/)
+
+My work here is licensed under [CC BY-NC 4.0](LICENSE). You can share and remix it with credit, but not use it commercially. Characters and logos owned by others (like Doctor Strange and the NBA jersey) still belong to their owners.
 
 ## Author
 
